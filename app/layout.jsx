@@ -1,21 +1,15 @@
-import { Outfit, DM_Sans, Space_Grotesk } from "next/font/google";
+import { Fraunces, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({
+const fraunces = Fraunces({
   subsets: ["latin"],
-  variable: "--font-outfit",
+  variable: "--font-fraunces",
   display: "swap",
 });
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space",
   display: "swap",
 });
 
@@ -26,8 +20,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${outfit.variable} ${dmSans.variable} ${spaceGrotesk.variable}`}>
-      <body className={`${dmSans.className} antialiased font-sans bg-neutral-50 text-primary-900`}>{children}</body>
+    <html lang="en" className={`${fraunces.variable} ${dmSans.variable}`}>
+      <body className={`${dmSans.className} antialiased font-sans bg-[#F9F8F6] text-[#1A1A1A]`}>{children}</body>
     </html>
   );
 }
